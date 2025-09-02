@@ -1,1 +1,1 @@
--
+- [Shortcodes](https://github.com/MinecraftTAS/minecrafttas.com/wiki/Shortcodes)
