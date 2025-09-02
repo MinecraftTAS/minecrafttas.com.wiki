@@ -16,3 +16,23 @@ Exactly like GitHub's [Alerts](https://docs.github.com/en/get-started/writing-on
 > {{% /note %}}
 > ```
 Same for every other type of alert
+## Spoiler
+```html
+{{% spoiler "This text will be in the summary html-tag" %}}
+This text will be in the detail html-tag
+{{% /spoiler %}}
+```
+## Youtube-Embed
+A cookie compliant youtube embed
+```html
+{{<youtube-embed "BL8uRJYDmMQ">}}
+```
+## Discord-Invite
+A discord style invite without guild data:
+```html
+{{<discordinvite "jGhNxpd">}}
+```
+To load the data, a load-discordinvite button has to be present on the site as well:
+```html
+{{<load-discordinvite>}}
+```
